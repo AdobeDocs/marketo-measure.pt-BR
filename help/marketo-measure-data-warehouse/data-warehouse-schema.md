@@ -18,9 +18,9 @@ topic_v2:
     internal-label: Security
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 940fee4abd0e09b6bf513b5e7526d3c242bd31c7
+source-git-commit: 85b421a896fb78f5469a41c8d11131802d08910c
 workflow-type: tm+mt
-source-wordcount: '21775'
+source-wordcount: '21772'
 ht-degree: 99%
 ---
 # Esquema de Data Warehouse {#data-warehouse-schema}
@@ -5804,7 +5804,7 @@ Uniões unem Impressões, Exibições de página, Visitas, Envio de formulário,
 
 >[!IMPORTANT]
 >
->O Marketo Measure descontinuará esta tabela em meados de 2024. Se quiser criá-lo do seu lado, execute [esta consulta SQL](/help/marketo-measure-data-warehouse/assets/BIZ_FACTS.sql).
+>A Marketo Measure substituiu essa tabela em 2024. Se quiser criá-lo do seu lado, execute [esta consulta SQL](/help/marketo-measure-data-warehouse/assets/BIZ_FACTS.txt).
 
 <table>
   <tbody>
