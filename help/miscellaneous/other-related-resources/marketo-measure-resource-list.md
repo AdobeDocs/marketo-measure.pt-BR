@@ -16,10 +16,10 @@ topic_v2:
     internal-label: Reporting
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 940fee4abd0e09b6bf513b5e7526d3c242bd31c7
+source-git-commit: da33730943944b81c0ff6c9070eb6ba9b524e0e3
 workflow-type: tm+mt
-source-wordcount: '341'
-ht-degree: 6%
+source-wordcount: '130'
+ht-degree: 23%
 ---
 # [!DNL Marketo Measure] Lista de recursos {#marketo-measure-resource-list}
 
@@ -57,46 +57,4 @@ Aqui estão vários links para artigos/vídeos pertinentes para ajudá-lo a come
 
 ## Vídeos {#videos}
 
-Estes são alguns vídeos para ajudar você a se atualizar:
-
-* [[!DNL Marketo Measure] Treinamento de Introdução](https://share.vidyard.com/watch/Pb4DuWJwtFgw3jUBDGneb4?) (22 minutos)
-* [[!DNL Marketo Measure] Relatórios no SFDC](https://experienceleague.adobe.com/docs/marketo-learn/tutorials/overview.html?lang=pt-BR) (30-45mins)
-
-**[[!DNL Marketo Measure] 101](https://experienceleague.adobe.com/docs/marketo-learn/tutorials/overview.html?lang=pt-BR) (~30 minutos)**
-
-Esta série de cursos foi criada como uma introdução geral aos conceitos básicos que você precisa saber para dominar o [!DNL Marketo Measure]. Ele fornece uma introdução ao conceito de atribuição, o que o [!DNL Marketo Measure] faz como uma ferramenta e a estrutura geral na qual o [!DNL Marketo Measure] opera.
-
-Tópicos abordados:
-
-* O que é atribuição
-* O que é [!DNL Marketo Measure]
-* Dados de [!DNL Marketo Measure]
-* Pontos de contato
-* Modelos de atribuição
-
-**[[!DNL Marketo Measure] Relatórios no SFDC](https://experienceleague.adobe.com/docs/marketo-learn/tutorials/overview.html?lang=pt-BR) (30-45 minutos)**
-
-Esta série de cursos foi criada como uma introdução aos [!DNL Marketo Measure] relatórios de estoque que foram instalados no Salesforce. Esses relatórios servem como base para a maioria dos relatórios que você faz com os dados do [!DNL Marketo Measure].
-
-Tópicos abordados:
-
-* Relatório de clientes em potencial por ID
-* Relatório de Clientes Potenciais por Canal
-* Relatório de Clientes Potenciais/Contatos ([!DNL Marketo Measure] Pessoas) por ID
-* Relatório de Clientes Potenciais/Contatos ([!DNL Marketo Measure] Pessoas) por Canal
-* Relatório de Oportunidades por ID
-* Relatório de Oportunidades por Canal
-
-**[Gerenciamento de canal](https://experienceleague.adobe.com/docs/marketo-learn/tutorials/overview.html?lang=pt-BR)**
-
-Este curso aborda várias maneiras de personalizar o [!DNL Marketo Measure], em termos de rastreamento online e offline. Este curso é mais avançado e pode não ser relevante para todos os usuários.
-
-Tópicos abordados:
-
-* Configuração de canal online
-* Criação e edição de regras de canal online
-* Mapeando [!DNL Salesforce] Campanhas para Canais
-* Campos de membro da campanha e da campanha
-* Gerenciamento de canal offline
-
-Aqui estão todos os [vídeos de e-learning sobre iniciantes](https://experienceleague.adobe.com/docs/marketo-learn/tutorials/overview.html?lang=pt-BR).
+Visite o [site de tutoriais](https://experienceleague.adobe.com/pt-br/docs/marketo-measure-learn/tutorials/overview){target="_blank"} para conhecer uma variedade de tópicos de vídeo e aprender a aproveitar ao máximo o Adobe Marketo Measure.
